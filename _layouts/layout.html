@@ -35,9 +35,6 @@
             <h1> {{ site.name }} </h1>
         </div>
         <div class="header-contact">
-        <p>
-            <a href="{{ site.tel_full }}"><i class="fa fa-mobile"></i> {{ site.tel }}</a>
-        </p>
         <address>
            <i class="fa fa-home"></i> <a href="{{ site.google_maps }}">
                <!-- {{ site.address.street }}<br/>
@@ -54,7 +51,7 @@
             {% endif %}
         </p>
         <p>
-            <a href="{{ site.email_full }}"><i class="fa fa-envelope-o"></i> {{ site.email }}</a><span class="header-contact__social"><br/><br/>
+            <span class="header-contact__social">
             <a href="https://github.com/{{ site.github }}"><i class="fa fa-github"></i> Github</a> /
             <a href="https://twitter.com/{{ site.twitter }}"><i class="fa fa-twitter"></i> Twitter</a></span>
         </p>
